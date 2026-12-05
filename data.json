@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:55:33.475271+09:00",
+  "updatedAt": "2026-12-05T17:44:31.691293+09:00",
   "domesticIndex": [
     {
       "itemCode": "KOSPI",
@@ -35,14 +35,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-04T20:15:00+09:00",
       "symbolCode": "KOSPI",
-      "fluctuationsRatioRaw": "-5.01",
-      "compareToPreviousClosePriceRaw": "-276.72",
       "closePriceRaw": "5241.55",
-      "accumulatedTradingValueRaw": "26045701000000",
-      "accumulatedTradingVolumeRaw": "261714000",
-      "lowPriceRaw": "5226.87",
+      "compareToPreviousClosePriceRaw": "-276.72",
+      "fluctuationsRatioRaw": "-5.01",
       "openPriceRaw": "5619.51",
-      "highPriceRaw": "5682.55"
+      "highPriceRaw": "5682.55",
+      "lowPriceRaw": "5226.87",
+      "accumulatedTradingVolumeRaw": "261714000",
+      "accumulatedTradingValueRaw": "26045701000000"
     },
     {
       "itemCode": "KOSDAQ",
@@ -78,14 +78,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-04T20:15:00+09:00",
       "symbolCode": "KOSDAQ",
-      "fluctuationsRatioRaw": "-5.92",
-      "compareToPreviousClosePriceRaw": "-44.74",
       "closePriceRaw": "711.39",
-      "accumulatedTradingValueRaw": "9343718000000",
-      "accumulatedTradingVolumeRaw": "731999000",
-      "lowPriceRaw": "708.47",
+      "compareToPreviousClosePriceRaw": "-44.74",
+      "fluctuationsRatioRaw": "-5.92",
       "openPriceRaw": "758.77",
-      "highPriceRaw": "759.68"
+      "highPriceRaw": "759.68",
+      "lowPriceRaw": "708.47",
+      "accumulatedTradingVolumeRaw": "731999000",
+      "accumulatedTradingValueRaw": "9343718000000"
     }
   ],
   "worldIndex": [
@@ -161,7 +161,7 @@
       "openPrice": "24,379.66",
       "highPrice": "24,531.22",
       "lowPrice": "24,063.13",
-      "accumulatedTradingVolume": "1,481,298천주",
+      "accumulatedTradingVolume": "1,493,164천주",
       "accumulatedTradingValue": "-",
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-04T17:15:59-05:00",
@@ -172,7 +172,7 @@
       "openPriceRaw": "24379.66",
       "highPriceRaw": "24531.22",
       "lowPriceRaw": "24063.13",
-      "accumulatedTradingVolumeRaw": "1481298000",
+      "accumulatedTradingVolumeRaw": "1493164000",
       "accumulatedTradingValueRaw": ""
     },
     {
@@ -258,22 +258,22 @@
       "openPrice": "349.76",
       "highPrice": "350.92",
       "lowPrice": "344.27",
-      "accumulatedTradingVolume": "33,392,262",
-      "accumulatedTradingValue": "116억 USD",
+      "accumulatedTradingVolume": "34,402,411",
+      "accumulatedTradingValue": "119억 USD",
       "localTradedAt": "2026-12-04T16:00:00-05:00",
       "marketStatus": "CLOSE",
       "overMarketPriceInfo": {
         "tradingSessionType": "AFTER_MARKET",
-        "overMarketStatus": "OPEN",
-        "overPrice": "345.05",
+        "overMarketStatus": "CLOSE",
+        "overPrice": "344.94",
         "compareToPreviousPrice": {
           "code": "5",
           "text": "하락",
           "name": "FALLING"
         },
-        "compareToPreviousClosePrice": "-0.82",
-        "fluctuationsRatio": "-0.24",
-        "localTradedAt": "2026-12-04T19:53:35-05:00"
+        "compareToPreviousClosePrice": "-0.93",
+        "fluctuationsRatio": "-0.27",
+        "localTradedAt": "2026-12-04T20:00:00-05:00"
       },
       "currencyType": {
         "code": "USD",
@@ -285,18 +285,18 @@
       "stockEndUrl": null,
       "marketValueFull": "5,026,245,788,340",
       "marketValueHangeul": "5조 262억 USD",
-      "marketValueKrwHangeul": "6,629조 6,182억원",
-      "marketValueKrwRaw": "6629618194820460",
-      "accumulatedTradingValueKrwRaw": "15280043873000",
+      "marketValueKrwHangeul": "6,632조 1,313억원",
+      "marketValueKrwRaw": "6632131317714630",
+      "accumulatedTradingValueKrwRaw": "15746839108000",
+      "marketValueFullRaw": "5026245788340",
+      "accumulatedTradingValueRaw": "11933944000",
+      "lowPriceRaw": "344.27",
+      "highPriceRaw": "350.92",
       "closePriceRaw": "345.87",
       "compareToPreviousClosePriceRaw": "-0.98",
-      "fluctuationsRatioRaw": "-0.28",
       "openPriceRaw": "349.76",
-      "highPriceRaw": "350.92",
-      "lowPriceRaw": "344.27",
-      "accumulatedTradingVolumeRaw": "33392262",
-      "accumulatedTradingValueRaw": "11584567000",
-      "marketValueFullRaw": "5026245788340"
+      "fluctuationsRatioRaw": "-0.28",
+      "accumulatedTradingVolumeRaw": "34402411"
     },
     {
       "reutersCode": "MSFT.O",
@@ -336,22 +336,22 @@
       "openPrice": "457.95",
       "highPrice": "459.16",
       "lowPrice": "446.13",
-      "accumulatedTradingVolume": "27,857,973",
-      "accumulatedTradingValue": "126억 USD",
+      "accumulatedTradingVolume": "28,213,238",
+      "accumulatedTradingValue": "127억 USD",
       "localTradedAt": "2026-12-04T16:00:00-05:00",
       "marketStatus": "CLOSE",
       "overMarketPriceInfo": {
         "tradingSessionType": "AFTER_MARKET",
-        "overMarketStatus": "OPEN",
-        "overPrice": "446.99",
+        "overMarketStatus": "CLOSE",
+        "overPrice": "446.49",
         "compareToPreviousPrice": {
           "code": "5",
           "text": "하락",
           "name": "FALLING"
         },
-        "compareToPreviousClosePrice": "-3.01",
-        "fluctuationsRatio": "-0.67",
-        "localTradedAt": "2026-12-04T19:54:59-05:00"
+        "compareToPreviousClosePrice": "-3.51",
+        "fluctuationsRatio": "-0.78",
+        "localTradedAt": "2026-12-04T20:00:00-05:00"
       },
       "currencyType": {
         "code": "USD",
@@ -363,18 +363,18 @@
       "stockEndUrl": null,
       "marketValueFull": "3,341,787,548,400",
       "marketValueHangeul": "3조 3,418억 USD",
-      "marketValueKrwHangeul": "4,407조 8,178억원",
-      "marketValueKrwRaw": "4407817776339600",
-      "accumulatedTradingValueKrwRaw": "16590639205000",
+      "marketValueKrwHangeul": "4,409조 4,887억원",
+      "marketValueKrwRaw": "4409488670113800",
+      "accumulatedTradingValueKrwRaw": "16807665647500",
+      "marketValueFullRaw": "3341787548400",
+      "accumulatedTradingValueRaw": "12737905000",
+      "lowPriceRaw": "446.13",
+      "highPriceRaw": "459.16",
       "closePriceRaw": "450.00",
       "compareToPreviousClosePriceRaw": "-17.11",
-      "fluctuationsRatioRaw": "-3.66",
       "openPriceRaw": "457.95",
-      "highPriceRaw": "459.16",
-      "lowPriceRaw": "446.13",
-      "accumulatedTradingVolumeRaw": "27857973",
-      "accumulatedTradingValueRaw": "12578195000",
-      "marketValueFullRaw": "3341787548400"
+      "fluctuationsRatioRaw": "-3.66",
+      "accumulatedTradingVolumeRaw": "28213238"
     },
     {
       "reutersCode": "GOOG.O",
@@ -414,22 +414,22 @@
       "openPrice": "285.68",
       "highPrice": "290.54",
       "lowPrice": "279.71",
-      "accumulatedTradingVolume": "19,331,298",
-      "accumulatedTradingValue": "54.7억 USD",
+      "accumulatedTradingVolume": "19,757,568",
+      "accumulatedTradingValue": "55.9억 USD",
       "localTradedAt": "2026-12-04T16:00:00-05:00",
       "marketStatus": "CLOSE",
       "overMarketPriceInfo": {
         "tradingSessionType": "AFTER_MARKET",
-        "overMarketStatus": "OPEN",
-        "overPrice": "278.40",
+        "overMarketStatus": "CLOSE",
+        "overPrice": "278.11",
         "compareToPreviousPrice": {
           "code": "5",
           "text": "하락",
           "name": "FALLING"
         },
-        "compareToPreviousClosePrice": "-3.35",
-        "fluctuationsRatio": "-1.19",
-        "localTradedAt": "2026-12-04T19:54:58-05:00"
+        "compareToPreviousClosePrice": "-3.64",
+        "fluctuationsRatio": "-1.29",
+        "localTradedAt": "2026-12-04T20:00:00-05:00"
       },
       "currencyType": {
         "code": "USD",
@@ -441,18 +441,18 @@
       "stockEndUrl": null,
       "marketValueFull": "1,571,883,250,000",
       "marketValueHangeul": "1조 5,719억 USD",
-      "marketValueKrwHangeul": "2,073조 3,140억원",
-      "marketValueKrwRaw": "2073314006750000",
-      "accumulatedTradingValueKrwRaw": "7218330382000",
+      "marketValueKrwHangeul": "2,074조 999억원",
+      "marketValueKrwRaw": "2074099948375000",
+      "accumulatedTradingValueKrwRaw": "7378992348000",
+      "marketValueFullRaw": "1571883250000",
+      "accumulatedTradingValueRaw": "5592264000",
+      "lowPriceRaw": "279.71",
+      "highPriceRaw": "290.54",
       "closePriceRaw": "281.75",
       "compareToPreviousClosePriceRaw": "-5.99",
-      "fluctuationsRatioRaw": "-2.08",
       "openPriceRaw": "285.68",
-      "highPriceRaw": "290.54",
-      "lowPriceRaw": "279.71",
-      "accumulatedTradingVolumeRaw": "19331298",
-      "accumulatedTradingValueRaw": "5472578000",
-      "marketValueFullRaw": "1571883250000"
+      "fluctuationsRatioRaw": "-2.08",
+      "accumulatedTradingVolumeRaw": "19757568"
     },
     {
       "reutersCode": "AMZN.O",
@@ -492,13 +492,13 @@
       "openPrice": "255.93",
       "highPrice": "259.43",
       "lowPrice": "252.33",
-      "accumulatedTradingVolume": "36,933,462",
-      "accumulatedTradingValue": "94.1억 USD",
+      "accumulatedTradingVolume": "37,754,870",
+      "accumulatedTradingValue": "96.1억 USD",
       "localTradedAt": "2026-12-04T16:00:00-05:00",
       "marketStatus": "CLOSE",
       "overMarketPriceInfo": {
         "tradingSessionType": "AFTER_MARKET",
-        "overMarketStatus": "OPEN",
+        "overMarketStatus": "CLOSE",
         "overPrice": "252.00",
         "compareToPreviousPrice": {
           "code": "5",
@@ -507,7 +507,7 @@
         },
         "compareToPreviousClosePrice": "-2.52",
         "fluctuationsRatio": "-0.99",
-        "localTradedAt": "2026-12-04T19:54:45-05:00"
+        "localTradedAt": "2026-12-04T20:00:00-05:00"
       },
       "currencyType": {
         "code": "USD",
@@ -519,18 +519,18 @@
       "stockEndUrl": null,
       "marketValueFull": "2,752,159,961,643",
       "marketValueHangeul": "2조 7,522억 USD",
-      "marketValueKrwHangeul": "3,630조 990억원",
-      "marketValueKrwRaw": "3630098989407117",
-      "accumulatedTradingValueKrwRaw": "12405424506000",
+      "marketValueKrwHangeul": "3,631조 4,751억원",
+      "marketValueKrwRaw": "3631475069387939",
+      "accumulatedTradingValueKrwRaw": "12685535772000",
+      "marketValueFullRaw": "2752159961643",
+      "accumulatedTradingValueRaw": "9613896000",
+      "lowPriceRaw": "252.33",
+      "highPriceRaw": "259.43",
       "closePriceRaw": "254.52",
       "compareToPreviousClosePriceRaw": "-4.26",
-      "fluctuationsRatioRaw": "-1.65",
       "openPriceRaw": "255.93",
-      "highPriceRaw": "259.43",
-      "lowPriceRaw": "252.33",
-      "accumulatedTradingVolumeRaw": "36933462",
-      "accumulatedTradingValueRaw": "9405174000",
-      "marketValueFullRaw": "2752159961643"
+      "fluctuationsRatioRaw": "-1.65",
+      "accumulatedTradingVolumeRaw": "37754870"
     },
     {
       "reutersCode": "NVDA.O",
@@ -570,22 +570,22 @@
       "openPrice": "140.05",
       "highPrice": "141.18",
       "lowPrice": "136.51",
-      "accumulatedTradingVolume": "329,551,759",
-      "accumulatedTradingValue": "459억 USD",
+      "accumulatedTradingVolume": "345,830,899",
+      "accumulatedTradingValue": "481억 USD",
       "localTradedAt": "2026-12-04T16:00:00-05:00",
       "marketStatus": "CLOSE",
       "overMarketPriceInfo": {
         "tradingSessionType": "AFTER_MARKET",
-        "overMarketStatus": "OPEN",
-        "overPrice": "133.88",
+        "overMarketStatus": "CLOSE",
+        "overPrice": "133.63",
         "compareToPreviousPrice": {
           "code": "5",
           "text": "하락",
           "name": "FALLING"
         },
-        "compareToPreviousClosePrice": "-4.93",
-        "fluctuationsRatio": "-3.55",
-        "localTradedAt": "2026-12-04T19:55:30-05:00"
+        "compareToPreviousClosePrice": "-5.18",
+        "fluctuationsRatio": "-3.73",
+        "localTradedAt": "2026-12-04T20:00:00-05:00"
       },
       "currencyType": {
         "code": "USD",
@@ -597,18 +597,18 @@
       "stockEndUrl": null,
       "marketValueFull": "3,345,321,000,000",
       "marketValueHangeul": "3조 3,453억 USD",
-      "marketValueKrwHangeul": "4,412조 4,784억원",
-      "marketValueKrwRaw": "4412478399000000",
-      "accumulatedTradingValueKrwRaw": "60494026407000",
+      "marketValueKrwHangeul": "4,414조 1,511억원",
+      "marketValueKrwRaw": "4414151059500000",
+      "accumulatedTradingValueKrwRaw": "63422974842500",
+      "marketValueFullRaw": "3345321000000",
+      "accumulatedTradingValueRaw": "48065915000",
+      "lowPriceRaw": "136.51",
+      "highPriceRaw": "141.18",
       "closePriceRaw": "138.81",
       "compareToPreviousClosePriceRaw": "-11.76",
-      "fluctuationsRatioRaw": "-7.81",
       "openPriceRaw": "140.05",
-      "highPriceRaw": "141.18",
-      "lowPriceRaw": "136.51",
-      "accumulatedTradingVolumeRaw": "329551759",
-      "accumulatedTradingValueRaw": "45863553000",
-      "marketValueFullRaw": "3345321000000"
+      "fluctuationsRatioRaw": "-7.81",
+      "accumulatedTradingVolumeRaw": "345830899"
     },
     {
       "reutersCode": "META.O",
@@ -648,22 +648,22 @@
       "openPrice": "631.17",
       "highPrice": "651.29",
       "lowPrice": "622.45",
-      "accumulatedTradingVolume": "13,511,247",
-      "accumulatedTradingValue": "85.3억 USD",
+      "accumulatedTradingVolume": "13,634,138",
+      "accumulatedTradingValue": "86.1억 USD",
       "localTradedAt": "2026-12-04T16:00:00-05:00",
       "marketStatus": "CLOSE",
       "overMarketPriceInfo": {
         "tradingSessionType": "AFTER_MARKET",
-        "overMarketStatus": "OPEN",
-        "overPrice": "618.00",
+        "overMarketStatus": "CLOSE",
+        "overPrice": "617.90",
         "compareToPreviousPrice": {
           "code": "5",
           "text": "하락",
           "name": "FALLING"
         },
-        "compareToPreviousClosePrice": "-7.70",
-        "fluctuationsRatio": "-1.23",
-        "localTradedAt": "2026-12-04T19:54:43-05:00"
+        "compareToPreviousClosePrice": "-7.80",
+        "fluctuationsRatio": "-1.25",
+        "localTradedAt": "2026-12-04T20:00:00-05:00"
       },
       "currencyType": {
         "code": "USD",
@@ -675,18 +675,18 @@
       "stockEndUrl": null,
       "marketValueFull": "1,624,457,484,443",
       "marketValueHangeul": "1조 6,245억 USD",
-      "marketValueKrwHangeul": "2,142조 6,594억원",
-      "marketValueKrwRaw": "2142659421980317",
-      "accumulatedTradingValueKrwRaw": "11255104821000",
+      "marketValueKrwHangeul": "2,143조 4,717억원",
+      "marketValueKrwRaw": "2143471650722539",
+      "accumulatedTradingValueKrwRaw": "11360335532000",
+      "marketValueFullRaw": "1624457484443",
+      "accumulatedTradingValueRaw": "8609576000",
+      "lowPriceRaw": "622.45",
+      "highPriceRaw": "651.29",
       "closePriceRaw": "625.70",
       "compareToPreviousClosePriceRaw": "-1.81",
-      "fluctuationsRatioRaw": "-0.29",
       "openPriceRaw": "631.17",
-      "highPriceRaw": "651.29",
-      "lowPriceRaw": "622.45",
-      "accumulatedTradingVolumeRaw": "13511247",
-      "accumulatedTradingValueRaw": "8533059000",
-      "marketValueFullRaw": "1624457484443"
+      "fluctuationsRatioRaw": "-0.29",
+      "accumulatedTradingVolumeRaw": "13634138"
     },
     {
       "reutersCode": "TSLA.O",
@@ -726,22 +726,22 @@
       "openPrice": "420.31",
       "highPrice": "424.57",
       "lowPrice": "408.35",
-      "accumulatedTradingVolume": "30,327,291",
-      "accumulatedTradingValue": "125억 USD",
+      "accumulatedTradingVolume": "31,365,757",
+      "accumulatedTradingValue": "129억 USD",
       "localTradedAt": "2026-12-04T16:00:00-05:00",
       "marketStatus": "CLOSE",
       "overMarketPriceInfo": {
         "tradingSessionType": "AFTER_MARKET",
-        "overMarketStatus": "OPEN",
-        "overPrice": "405.50",
+        "overMarketStatus": "CLOSE",
+        "overPrice": "405.32",
         "compareToPreviousPrice": {
           "code": "5",
           "text": "하락",
           "name": "FALLING"
         },
-        "compareToPreviousClosePrice": "-5.15",
-        "fluctuationsRatio": "-1.25",
-        "localTradedAt": "2026-12-04T19:55:28-05:00"
+        "compareToPreviousClosePrice": "-5.33",
+        "fluctuationsRatio": "-1.30",
+        "localTradedAt": "2026-12-04T20:00:00-05:00"
       },
       "currencyType": {
         "code": "USD",
@@ -753,18 +753,18 @@
       "stockEndUrl": null,
       "marketValueFull": "1,623,200,050,525",
       "marketValueHangeul": "1조 6,232억 USD",
-      "marketValueKrwHangeul": "2,141조 9억원",
-      "marketValueKrwRaw": "2141000866642475",
-      "accumulatedTradingValueKrwRaw": "16510097108000",
+      "marketValueKrwHangeul": "2,141조 8,125억원",
+      "marketValueKrwRaw": "2141812466667738",
+      "accumulatedTradingValueKrwRaw": "17077385962000",
+      "marketValueFullRaw": "1623200050525",
+      "accumulatedTradingValueRaw": "12942316000",
+      "lowPriceRaw": "408.35",
+      "highPriceRaw": "424.57",
       "closePriceRaw": "410.65",
       "compareToPreviousClosePriceRaw": "-14.11",
-      "fluctuationsRatioRaw": "-3.32",
       "openPriceRaw": "420.31",
-      "highPriceRaw": "424.57",
-      "lowPriceRaw": "408.35",
-      "accumulatedTradingVolumeRaw": "30327291",
-      "accumulatedTradingValueRaw": "12517132000",
-      "marketValueFullRaw": "1623200050525"
+      "fluctuationsRatioRaw": "-3.32",
+      "accumulatedTradingVolumeRaw": "31365757"
     }
   ],
   "krStocks": [
@@ -857,16 +857,16 @@
       },
       "symbolCode": "005930",
       "closePriceRaw": "190900",
+      "marketSessionType": "afterMarket",
+      "marketValueFull": "1,116,054,586,267,200",
+      "marketValueFullRaw": "1116054586267200",
       "compareToPreviousClosePriceRaw": "-10100",
       "fluctuationsRatioRaw": "-5.02",
       "openPriceRaw": "207500",
       "highPriceRaw": "210500",
       "lowPriceRaw": "188400",
       "accumulatedTradingVolumeRaw": "26062392",
-      "accumulatedTradingValueRaw": "5167137000000",
-      "marketSessionType": "afterMarket",
-      "marketValueFull": "1,116,054,586,267,200",
-      "marketValueFullRaw": "1116054586267200"
+      "accumulatedTradingValueRaw": "5167137000000"
     },
     {
       "itemCode": "000660",
@@ -957,16 +957,16 @@
       },
       "symbolCode": "000660",
       "closePriceRaw": "1268000",
+      "marketSessionType": "afterMarket",
+      "marketValueFull": "896,221,249,924,000",
+      "marketValueFullRaw": "896221249924000",
       "compareToPreviousClosePriceRaw": "-69000",
       "fluctuationsRatioRaw": "-5.16",
       "openPriceRaw": "1387000",
       "highPriceRaw": "1431000",
       "lowPriceRaw": "1245000",
       "accumulatedTradingVolumeRaw": "5699709",
-      "accumulatedTradingValueRaw": "7604575000000",
-      "marketSessionType": "afterMarket",
-      "marketValueFull": "896,221,249,924,000",
-      "marketValueFullRaw": "896221249924000"
+      "accumulatedTradingValueRaw": "7604575000000"
     }
   ]
 }
