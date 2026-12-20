@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:24:09.723665+09:00",
+  "updatedAt": "2026-12-20T14:28:15.265118+09:00",
   "domesticIndex": [
     {
       "itemCode": "KOSPI",
@@ -35,12 +35,12 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-18T20:15:00+09:00",
       "symbolCode": "KOSPI",
+      "closePriceRaw": "5150.48",
+      "compareToPreviousClosePriceRaw": "-3.18",
       "fluctuationsRatioRaw": "-0.06",
       "openPriceRaw": "5145.57",
       "highPriceRaw": "5236.44",
       "lowPriceRaw": "5113.76",
-      "closePriceRaw": "5150.48",
-      "compareToPreviousClosePriceRaw": "-3.18",
       "accumulatedTradingVolumeRaw": "227718000",
       "accumulatedTradingValueRaw": "17512801000000"
     },
@@ -78,12 +78,12 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-18T20:15:00+09:00",
       "symbolCode": "KOSDAQ",
+      "closePriceRaw": "746.92",
+      "compareToPreviousClosePriceRaw": "3.46",
       "fluctuationsRatioRaw": "0.47",
       "openPriceRaw": "747.56",
       "highPriceRaw": "756.89",
       "lowPriceRaw": "742.03",
-      "closePriceRaw": "746.92",
-      "compareToPreviousClosePriceRaw": "3.46",
       "accumulatedTradingVolumeRaw": "528409000",
       "accumulatedTradingValueRaw": "8164306000000"
     }
@@ -123,14 +123,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-18T16:40:41-05:00",
       "symbolCode": "DJI",
-      "closePriceRaw": "49574.63",
-      "compareToPreviousClosePriceRaw": "600.84",
       "fluctuationsRatioRaw": "1.23",
       "openPriceRaw": "49158.93",
       "highPriceRaw": "49850.11",
       "lowPriceRaw": "49019.63",
       "accumulatedTradingVolumeRaw": "1240574000",
-      "accumulatedTradingValueRaw": ""
+      "accumulatedTradingValueRaw": "",
+      "closePriceRaw": "49574.63",
+      "compareToPreviousClosePriceRaw": "600.84"
     },
     {
       "reutersCode": ".IXIC",
@@ -166,14 +166,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-18T17:15:59-05:00",
       "symbolCode": "IXIC",
-      "closePriceRaw": "24888.18",
-      "compareToPreviousClosePriceRaw": "468.00",
       "fluctuationsRatioRaw": "1.92",
       "openPriceRaw": "24399.77",
       "highPriceRaw": "24897.03",
       "lowPriceRaw": "24312.74",
       "accumulatedTradingVolumeRaw": "4615843000",
-      "accumulatedTradingValueRaw": ""
+      "accumulatedTradingValueRaw": "",
+      "closePriceRaw": "24888.18",
+      "compareToPreviousClosePriceRaw": "468.00"
     },
     {
       "reutersCode": ".INX",
@@ -209,14 +209,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-18T16:40:32-05:00",
       "symbolCode": "SPX",
-      "closePriceRaw": "7301.33",
-      "compareToPreviousClosePriceRaw": "104.73",
       "fluctuationsRatioRaw": "1.46",
       "openPriceRaw": "7199.26",
       "highPriceRaw": "7317.13",
       "lowPriceRaw": "7181.06",
       "accumulatedTradingVolumeRaw": "6803050000",
-      "accumulatedTradingValueRaw": ""
+      "accumulatedTradingValueRaw": "",
+      "closePriceRaw": "7301.33",
+      "compareToPreviousClosePriceRaw": "104.73"
     }
   ],
   "usStocks": [
@@ -835,8 +835,8 @@
         "tradableStatusUpdatedAt": "2026-12-18T07:10:13.686+09:00",
         "accumulatedTradingVolume": "9,830,429",
         "accumulatedTradingValue": "1조 7,600억",
-        "accumulatedTradingValueRaw": "1760027000000",
-        "accumulatedTradingVolumeRaw": "9830429"
+        "accumulatedTradingVolumeRaw": "9830429",
+        "accumulatedTradingValueRaw": "1760027000000"
       },
       "integratedPriceInfo": {
         "openPrice": "181,600",
@@ -844,29 +844,29 @@
         "lowPrice": "175,900",
         "accumulatedTradingVolume": "27,375,110",
         "accumulatedTradingValue": "4조 8,862억",
-        "accumulatedTradingValueRaw": "4886180000000",
-        "accumulatedTradingVolumeRaw": "27375110"
+        "accumulatedTradingVolumeRaw": "27375110",
+        "accumulatedTradingValueRaw": "4886180000000"
       },
       "isinCode": "KR7005930003",
       "myDataCode": null,
       "stockEndUrl": null,
+      "symbolCode": "005930",
       "currencyType": {
         "code": "KRW",
         "text": "Republic of Korea won",
         "name": "KRW"
       },
-      "symbolCode": "005930",
-      "closePriceRaw": "177800",
-      "highPriceRaw": "180900",
       "openPriceRaw": "179000",
+      "highPriceRaw": "180900",
       "lowPriceRaw": "175900",
-      "fluctuationsRatioRaw": "-0.67",
-      "marketSessionType": "afterMarket",
-      "compareToPreviousClosePriceRaw": "-1200",
-      "marketValueFullRaw": "1039468336502400",
-      "accumulatedTradingValueRaw": "3126153000000",
       "accumulatedTradingVolumeRaw": "17544681",
-      "marketValueFull": "1,039,468,336,502,400"
+      "accumulatedTradingValueRaw": "3126153000000",
+      "marketValueFull": "1,039,468,336,502,400",
+      "marketValueFullRaw": "1039468336502400",
+      "marketSessionType": "afterMarket",
+      "closePriceRaw": "177800",
+      "compareToPreviousClosePriceRaw": "-1200",
+      "fluctuationsRatioRaw": "-0.67"
     },
     {
       "itemCode": "000660",
@@ -935,8 +935,8 @@
         "tradableStatusUpdatedAt": "2026-12-18T07:10:12.582+09:00",
         "accumulatedTradingVolume": "1,637,929",
         "accumulatedTradingValue": "2조 158억",
-        "accumulatedTradingValueRaw": "2015846000000",
-        "accumulatedTradingVolumeRaw": "1637929"
+        "accumulatedTradingVolumeRaw": "1637929",
+        "accumulatedTradingValueRaw": "2015846000000"
       },
       "integratedPriceInfo": {
         "openPrice": "1,250,000",
@@ -944,29 +944,29 @@
         "lowPrice": "1,194,000",
         "accumulatedTradingVolume": "4,703,863",
         "accumulatedTradingValue": "5조 7,797억",
-        "accumulatedTradingValueRaw": "5779676000000",
-        "accumulatedTradingVolumeRaw": "4703863"
+        "accumulatedTradingVolumeRaw": "4703863",
+        "accumulatedTradingValueRaw": "5779676000000"
       },
       "isinCode": "KR7000660001",
       "myDataCode": null,
       "stockEndUrl": null,
+      "symbolCode": "000660",
       "currencyType": {
         "code": "KRW",
         "text": "Republic of Korea won",
         "name": "KRW"
       },
-      "symbolCode": "000660",
-      "closePriceRaw": "1224000",
-      "highPriceRaw": "1267000",
       "openPriceRaw": "1229000",
+      "highPriceRaw": "1267000",
       "lowPriceRaw": "1194000",
-      "fluctuationsRatioRaw": "0.00",
-      "marketSessionType": "afterMarket",
-      "compareToPreviousClosePriceRaw": "0",
-      "marketValueFullRaw": "865122089832000",
-      "accumulatedTradingValueRaw": "3763830000000",
       "accumulatedTradingVolumeRaw": "3065934",
-      "marketValueFull": "865,122,089,832,000"
+      "accumulatedTradingValueRaw": "3763830000000",
+      "marketValueFull": "865,122,089,832,000",
+      "marketValueFullRaw": "865122089832000",
+      "marketSessionType": "afterMarket",
+      "closePriceRaw": "1224000",
+      "compareToPreviousClosePriceRaw": "0",
+      "fluctuationsRatioRaw": "0.00"
     }
   ]
 }
