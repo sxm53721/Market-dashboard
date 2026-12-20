@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:02:06.766578+09:00",
+  "updatedAt": "2026-12-21T01:07:07.511348+09:00",
   "domesticIndex": [
     {
       "itemCode": "KOSPI",
@@ -14,10 +14,10 @@
         "closePriceSendTime": "1630",
         "nameKor": "코스피",
         "nameEng": "KOSPI",
+        "name": "KOSPI",
         "nationCode": "KOR",
         "nationName": "대한민국",
-        "stockType": "domestic",
-        "name": "KOSPI"
+        "stockType": "domestic"
       },
       "closePrice": "5,150.48",
       "compareToPreviousClosePrice": "-3.18",
@@ -35,14 +35,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-18T20:15:00+09:00",
       "symbolCode": "KOSPI",
+      "accumulatedTradingValueRaw": "17512801000000",
       "closePriceRaw": "5150.48",
       "compareToPreviousClosePriceRaw": "-3.18",
       "fluctuationsRatioRaw": "-0.06",
       "openPriceRaw": "5145.57",
       "highPriceRaw": "5236.44",
       "lowPriceRaw": "5113.76",
-      "accumulatedTradingVolumeRaw": "227718000",
-      "accumulatedTradingValueRaw": "17512801000000"
+      "accumulatedTradingVolumeRaw": "227718000"
     },
     {
       "itemCode": "KOSDAQ",
@@ -57,10 +57,10 @@
         "closePriceSendTime": "1630",
         "nameKor": "코스닥",
         "nameEng": "KOSDAQ",
+        "name": "KOSDAQ",
         "nationCode": "KOR",
         "nationName": "대한민국",
-        "stockType": "domestic",
-        "name": "KOSDAQ"
+        "stockType": "domestic"
       },
       "closePrice": "746.92",
       "compareToPreviousClosePrice": "3.46",
@@ -78,14 +78,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-18T20:15:00+09:00",
       "symbolCode": "KOSDAQ",
+      "accumulatedTradingValueRaw": "8164306000000",
       "closePriceRaw": "746.92",
       "compareToPreviousClosePriceRaw": "3.46",
       "fluctuationsRatioRaw": "0.47",
       "openPriceRaw": "747.56",
       "highPriceRaw": "756.89",
       "lowPriceRaw": "742.03",
-      "accumulatedTradingVolumeRaw": "528409000",
-      "accumulatedTradingValueRaw": "8164306000000"
+      "accumulatedTradingVolumeRaw": "528409000"
     }
   ],
   "worldIndex": [
@@ -234,10 +234,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "나스닥 증권거래소",
         "nameEng": "NASDAQ Stock Exchange",
-        "name": "NASDAQ",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock"
+        "stockType": "worldstock",
+        "name": "NASDAQ"
       },
       "closePrice": "337.76",
       "compareToPreviousClosePrice": "9.03",
@@ -288,15 +288,15 @@
       "marketValueKrwHangeul": "6,601조 7,843억원",
       "marketValueKrwRaw": "6601784270670400",
       "accumulatedTradingValueKrwRaw": "66239317235000",
-      "compareToPreviousClosePriceRaw": "9.03",
-      "fluctuationsRatioRaw": "2.75",
       "openPriceRaw": "331.72",
       "highPriceRaw": "338.80",
       "lowPriceRaw": "326.33",
       "accumulatedTradingVolumeRaw": "146212118",
       "accumulatedTradingValueRaw": "49248563000",
       "marketValueFullRaw": "4908389792320",
-      "closePriceRaw": "337.76"
+      "closePriceRaw": "337.76",
+      "compareToPreviousClosePriceRaw": "9.03",
+      "fluctuationsRatioRaw": "2.75"
     },
     {
       "reutersCode": "MSFT.O",
@@ -312,10 +312,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "나스닥 증권거래소",
         "nameEng": "NASDAQ Stock Exchange",
-        "name": "NASDAQ",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock"
+        "stockType": "worldstock",
+        "name": "NASDAQ"
       },
       "closePrice": "452.15",
       "compareToPreviousClosePrice": "12.95",
@@ -366,15 +366,15 @@
       "marketValueKrwHangeul": "4,516조 1,790억원",
       "marketValueKrwRaw": "4516178950694015",
       "accumulatedTradingValueKrwRaw": "38108826500000",
-      "compareToPreviousClosePriceRaw": "12.95",
-      "fluctuationsRatioRaw": "2.95",
       "openPriceRaw": "445.22",
       "highPriceRaw": "453.76",
       "lowPriceRaw": "441.78",
       "accumulatedTradingVolumeRaw": "62871073",
       "accumulatedTradingValueRaw": "28333700000",
       "marketValueFullRaw": "3357753866687",
-      "closePriceRaw": "452.15"
+      "closePriceRaw": "452.15",
+      "compareToPreviousClosePriceRaw": "12.95",
+      "fluctuationsRatioRaw": "2.95"
     },
     {
       "reutersCode": "GOOG.O",
@@ -390,10 +390,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "나스닥 증권거래소",
         "nameEng": "NASDAQ Stock Exchange",
-        "name": "NASDAQ",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock"
+        "stockType": "worldstock",
+        "name": "NASDAQ"
       },
       "closePrice": "278.61",
       "compareToPreviousClosePrice": "3.32",
@@ -444,15 +444,15 @@
       "marketValueKrwHangeul": "2,090조 6,212억원",
       "marketValueKrwRaw": "2090621180550000",
       "accumulatedTradingValueKrwRaw": "19115257015000",
-      "compareToPreviousClosePriceRaw": "3.32",
-      "fluctuationsRatioRaw": "1.21",
       "openPriceRaw": "274.77",
       "highPriceRaw": "279.26",
       "lowPriceRaw": "271.60",
       "accumulatedTradingVolumeRaw": "51154263",
       "accumulatedTradingValueRaw": "14212087000",
       "marketValueFullRaw": "1554365190000",
-      "closePriceRaw": "278.61"
+      "closePriceRaw": "278.61",
+      "compareToPreviousClosePriceRaw": "3.32",
+      "fluctuationsRatioRaw": "1.21"
     },
     {
       "reutersCode": "AMZN.O",
@@ -468,10 +468,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "나스닥 증권거래소",
         "nameEng": "NASDAQ Stock Exchange",
-        "name": "NASDAQ",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock"
+        "stockType": "worldstock",
+        "name": "NASDAQ"
       },
       "closePrice": "264.38",
       "compareToPreviousClosePrice": "4.95",
@@ -522,15 +522,15 @@
       "marketValueKrwHangeul": "3,845조 557억원",
       "marketValueKrwRaw": "3845055744682300",
       "accumulatedTradingValueKrwRaw": "31875176520000",
-      "compareToPreviousClosePriceRaw": "4.95",
-      "fluctuationsRatioRaw": "1.91",
       "openPriceRaw": "260.90",
       "highPriceRaw": "266.71",
       "lowPriceRaw": "258.89",
       "accumulatedTradingVolumeRaw": "89711697",
       "accumulatedTradingValueRaw": "23699016000",
       "marketValueFullRaw": "2858777505340",
-      "closePriceRaw": "264.38"
+      "closePriceRaw": "264.38",
+      "compareToPreviousClosePriceRaw": "4.95",
+      "fluctuationsRatioRaw": "1.91"
     },
     {
       "reutersCode": "NVDA.O",
@@ -546,10 +546,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "나스닥 증권거래소",
         "nameEng": "NASDAQ Stock Exchange",
-        "name": "NASDAQ",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock"
+        "stockType": "worldstock",
+        "name": "NASDAQ"
       },
       "closePrice": "141.22",
       "compareToPreviousClosePrice": "3.45",
@@ -600,15 +600,15 @@
       "marketValueKrwHangeul": "4,558조 5,816억원",
       "marketValueKrwRaw": "4558581600000000",
       "accumulatedTradingValueKrwRaw": "71277871500000",
-      "compareToPreviousClosePriceRaw": "3.45",
-      "fluctuationsRatioRaw": "2.50",
       "openPriceRaw": "137.69",
       "highPriceRaw": "141.72",
       "lowPriceRaw": "134.57",
       "accumulatedTradingVolumeRaw": "380979974",
       "accumulatedTradingValueRaw": "52994700000",
       "marketValueFullRaw": "3389280000000",
-      "closePriceRaw": "141.22"
+      "closePriceRaw": "141.22",
+      "compareToPreviousClosePriceRaw": "3.45",
+      "fluctuationsRatioRaw": "2.50"
     },
     {
       "reutersCode": "META.O",
@@ -624,10 +624,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "나스닥 증권거래소",
         "nameEng": "NASDAQ Stock Exchange",
-        "name": "NASDAQ",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock"
+        "stockType": "worldstock",
+        "name": "NASDAQ"
       },
       "closePrice": "712.46",
       "compareToPreviousClosePrice": "8.66",
@@ -678,15 +678,15 @@
       "marketValueKrwHangeul": "2,487조 8,544억원",
       "marketValueKrwRaw": "2487854430633790",
       "accumulatedTradingValueKrwRaw": "18880944565000",
-      "compareToPreviousClosePriceRaw": "8.66",
-      "fluctuationsRatioRaw": "1.23",
       "openPriceRaw": "710.76",
       "highPriceRaw": "716.38",
       "lowPriceRaw": "706.70",
       "accumulatedTradingVolumeRaw": "19704090",
       "accumulatedTradingValueRaw": "14037877000",
       "marketValueFullRaw": "1849705896382",
-      "closePriceRaw": "712.46"
+      "closePriceRaw": "712.46",
+      "compareToPreviousClosePriceRaw": "8.66",
+      "fluctuationsRatioRaw": "1.23"
     },
     {
       "reutersCode": "TSLA.O",
@@ -702,10 +702,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "나스닥 증권거래소",
         "nameEng": "NASDAQ Stock Exchange",
-        "name": "NASDAQ",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock"
+        "stockType": "worldstock",
+        "name": "NASDAQ"
       },
       "closePrice": "393.33",
       "compareToPreviousClosePrice": "17.30",
@@ -756,15 +756,15 @@
       "marketValueKrwHangeul": "2,091조 1,230억원",
       "marketValueKrwRaw": "2091122990500500",
       "accumulatedTradingValueKrwRaw": "30125257545000",
-      "compareToPreviousClosePriceRaw": "17.30",
-      "fluctuationsRatioRaw": "4.60",
       "openPriceRaw": "375.50",
       "highPriceRaw": "393.82",
       "lowPriceRaw": "374.59",
       "accumulatedTradingVolumeRaw": "57381647",
       "accumulatedTradingValueRaw": "22397961000",
       "marketValueFullRaw": "1554738282900",
-      "closePriceRaw": "393.33"
+      "closePriceRaw": "393.33",
+      "compareToPreviousClosePriceRaw": "17.30",
+      "fluctuationsRatioRaw": "4.60"
     }
   ],
   "krStocks": [
@@ -781,10 +781,10 @@
         "closePriceSendTime": "1630",
         "nameKor": "코스피",
         "nameEng": "KOSPI",
-        "name": "KOSPI",
         "nationCode": "KOR",
         "nationName": "대한민국",
-        "stockType": "domestic"
+        "stockType": "domestic",
+        "name": "KOSPI"
       },
       "closePrice": "177,800",
       "compareToPreviousClosePrice": "-1,200",
@@ -850,20 +850,20 @@
       "isinCode": "KR7005930003",
       "myDataCode": null,
       "stockEndUrl": null,
-      "symbolCode": "005930",
       "currencyType": {
         "code": "KRW",
         "text": "Republic of Korea won",
         "name": "KRW"
       },
-      "compareToPreviousClosePriceRaw": "-1200",
+      "symbolCode": "005930",
       "fluctuationsRatioRaw": "-0.67",
       "openPriceRaw": "179000",
       "highPriceRaw": "180900",
       "lowPriceRaw": "175900",
-      "accumulatedTradingVolumeRaw": "17544681",
       "marketSessionType": "afterMarket",
       "closePriceRaw": "177800",
+      "compareToPreviousClosePriceRaw": "-1200",
+      "accumulatedTradingVolumeRaw": "17544681",
       "accumulatedTradingValueRaw": "3126153000000",
       "marketValueFull": "1,039,468,336,502,400",
       "marketValueFullRaw": "1039468336502400"
@@ -881,10 +881,10 @@
         "closePriceSendTime": "1630",
         "nameKor": "코스피",
         "nameEng": "KOSPI",
-        "name": "KOSPI",
         "nationCode": "KOR",
         "nationName": "대한민국",
-        "stockType": "domestic"
+        "stockType": "domestic",
+        "name": "KOSPI"
       },
       "closePrice": "1,224,000",
       "compareToPreviousClosePrice": "0",
@@ -950,20 +950,20 @@
       "isinCode": "KR7000660001",
       "myDataCode": null,
       "stockEndUrl": null,
-      "symbolCode": "000660",
       "currencyType": {
         "code": "KRW",
         "text": "Republic of Korea won",
         "name": "KRW"
       },
-      "compareToPreviousClosePriceRaw": "0",
+      "symbolCode": "000660",
       "fluctuationsRatioRaw": "0.00",
       "openPriceRaw": "1229000",
       "highPriceRaw": "1267000",
       "lowPriceRaw": "1194000",
-      "accumulatedTradingVolumeRaw": "3065934",
       "marketSessionType": "afterMarket",
       "closePriceRaw": "1224000",
+      "compareToPreviousClosePriceRaw": "0",
+      "accumulatedTradingVolumeRaw": "3065934",
       "accumulatedTradingValueRaw": "3763830000000",
       "marketValueFull": "865,122,089,832,000",
       "marketValueFullRaw": "865122089832000"
