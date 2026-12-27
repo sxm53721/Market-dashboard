@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:06:51.035146+09:00",
+  "updatedAt": "2026-12-28T03:02:29.738888+09:00",
   "domesticIndex": [
     {
       "itemCode": "KOSPI",
@@ -14,10 +14,10 @@
         "closePriceSendTime": "1630",
         "nameKor": "코스피",
         "nameEng": "KOSPI",
+        "name": "KOSPI",
         "nationCode": "KOR",
         "nationName": "대한민국",
-        "stockType": "domestic",
-        "name": "KOSPI"
+        "stockType": "domestic"
       },
       "closePrice": "5,246.43",
       "compareToPreviousClosePrice": "22.99",
@@ -36,13 +36,13 @@
       "localTradedAt": "2026-12-24T20:15:00+09:00",
       "symbolCode": "KOSPI",
       "closePriceRaw": "5246.43",
-      "accumulatedTradingVolumeRaw": "166544000",
-      "accumulatedTradingValueRaw": "10979438000000",
-      "lowPriceRaw": "5230.48",
       "compareToPreviousClosePriceRaw": "22.99",
       "fluctuationsRatioRaw": "0.44",
       "openPriceRaw": "5293.32",
-      "highPriceRaw": "5297.60"
+      "highPriceRaw": "5297.60",
+      "lowPriceRaw": "5230.48",
+      "accumulatedTradingVolumeRaw": "166544000",
+      "accumulatedTradingValueRaw": "10979438000000"
     },
     {
       "itemCode": "KOSDAQ",
@@ -57,10 +57,10 @@
         "closePriceSendTime": "1630",
         "nameKor": "코스닥",
         "nameEng": "KOSDAQ",
+        "name": "KOSDAQ",
         "nationCode": "KOR",
         "nationName": "대한민국",
-        "stockType": "domestic",
-        "name": "KOSDAQ"
+        "stockType": "domestic"
       },
       "closePrice": "737.23",
       "compareToPreviousClosePrice": "-3.30",
@@ -79,13 +79,13 @@
       "localTradedAt": "2026-12-24T20:15:00+09:00",
       "symbolCode": "KOSDAQ",
       "closePriceRaw": "737.23",
-      "accumulatedTradingVolumeRaw": "537538000",
-      "accumulatedTradingValueRaw": "7542546000000",
-      "lowPriceRaw": "733.91",
       "compareToPreviousClosePriceRaw": "-3.30",
       "fluctuationsRatioRaw": "-0.45",
       "openPriceRaw": "746.56",
-      "highPriceRaw": "748.84"
+      "highPriceRaw": "748.84",
+      "lowPriceRaw": "733.91",
+      "accumulatedTradingVolumeRaw": "537538000",
+      "accumulatedTradingValueRaw": "7542546000000"
     }
   ],
   "worldIndex": [
@@ -102,10 +102,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "뉴욕 거래소",
         "nameEng": "New York Stock Exchange",
+        "name": "NYSE",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock",
-        "name": "NYSE"
+        "stockType": "worldstock"
       },
       "closePrice": "50,539.15",
       "compareToPreviousClosePrice": "432.69",
@@ -123,14 +123,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-24T13:50:51-05:00",
       "symbolCode": "DJI",
-      "accumulatedTradingValueRaw": "",
       "accumulatedTradingVolumeRaw": "233654000",
       "lowPriceRaw": "50223.47",
       "highPriceRaw": "50554.51",
       "openPriceRaw": "50234.93",
       "fluctuationsRatioRaw": "0.86",
       "compareToPreviousClosePriceRaw": "432.69",
-      "closePriceRaw": "50539.15"
+      "closePriceRaw": "50539.15",
+      "accumulatedTradingValueRaw": ""
     },
     {
       "reutersCode": ".IXIC",
@@ -145,10 +145,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "나스닥 증권거래소",
         "nameEng": "NASDAQ Stock Exchange",
+        "name": "NASDAQ",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock",
-        "name": "NASDAQ"
+        "stockType": "worldstock"
       },
       "closePrice": "25,187.15",
       "compareToPreviousClosePrice": "158.19",
@@ -166,14 +166,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-24T14:15:59-05:00",
       "symbolCode": "IXIC",
-      "accumulatedTradingValueRaw": "",
       "accumulatedTradingVolumeRaw": "776592000",
       "lowPriceRaw": "25108.72",
       "highPriceRaw": "25258.41",
       "openPriceRaw": "25111.05",
       "fluctuationsRatioRaw": "0.63",
       "compareToPreviousClosePriceRaw": "158.19",
-      "closePriceRaw": "25187.15"
+      "closePriceRaw": "25187.15",
+      "accumulatedTradingValueRaw": ""
     },
     {
       "reutersCode": ".INX",
@@ -188,10 +188,10 @@
         "closePriceSendTime": "2031",
         "nameKor": "뉴욕 거래소",
         "nameEng": "New York Stock Exchange",
+        "name": "NYSE",
         "nationCode": "USA",
         "nationName": "미국",
-        "stockType": "worldstock",
-        "name": "NYSE"
+        "stockType": "worldstock"
       },
       "closePrice": "7,430.93",
       "compareToPreviousClosePrice": "52.49",
@@ -209,14 +209,14 @@
       "marketStatus": "CLOSE",
       "localTradedAt": "2026-12-24T13:41:06-05:00",
       "symbolCode": "SPX",
-      "accumulatedTradingValueRaw": "",
       "accumulatedTradingVolumeRaw": "1107469000",
       "lowPriceRaw": "7393.87",
       "highPriceRaw": "7436.59",
       "openPriceRaw": "7396.35",
       "fluctuationsRatioRaw": "0.71",
       "compareToPreviousClosePriceRaw": "52.49",
-      "closePriceRaw": "7430.93"
+      "closePriceRaw": "7430.93",
+      "accumulatedTradingValueRaw": ""
     }
   ],
   "usStocks": [
@@ -289,14 +289,14 @@
       "marketValueKrwRaw": "6732279399469988",
       "accumulatedTradingValueKrwRaw": "5977338907000",
       "closePriceRaw": "345.67",
-      "accumulatedTradingVolumeRaw": "12929927",
-      "accumulatedTradingValueRaw": "4460035000",
-      "lowPriceRaw": "342.60",
       "compareToPreviousClosePriceRaw": "3.24",
       "fluctuationsRatioRaw": "0.95",
-      "marketValueFullRaw": "5023339351940",
       "openPriceRaw": "343.58",
-      "highPriceRaw": "345.83"
+      "highPriceRaw": "345.83",
+      "lowPriceRaw": "342.60",
+      "accumulatedTradingVolumeRaw": "12929927",
+      "accumulatedTradingValueRaw": "4460035000",
+      "marketValueFullRaw": "5023339351940"
     },
     {
       "reutersCode": "MSFT.O",
@@ -367,14 +367,14 @@
       "marketValueKrwRaw": "4644175176524760",
       "accumulatedTradingValueKrwRaw": "4527623123800",
       "closePriceRaw": "466.63",
-      "accumulatedTradingVolumeRaw": "7264202",
-      "accumulatedTradingValueRaw": "3378319000",
-      "lowPriceRaw": "462.58",
       "compareToPreviousClosePriceRaw": "6.42",
       "fluctuationsRatioRaw": "1.40",
-      "marketValueFullRaw": "3465285163800",
       "openPriceRaw": "465.28",
-      "highPriceRaw": "466.88"
+      "highPriceRaw": "466.88",
+      "lowPriceRaw": "462.58",
+      "accumulatedTradingVolumeRaw": "7264202",
+      "accumulatedTradingValueRaw": "3378319000",
+      "marketValueFullRaw": "3465285163800"
     },
     {
       "reutersCode": "GOOG.O",
@@ -445,14 +445,14 @@
       "marketValueKrwRaw": "2162341401360000",
       "accumulatedTradingValueKrwRaw": "2834017744600",
       "closePriceRaw": "289.20",
-      "accumulatedTradingVolumeRaw": "7330184",
-      "accumulatedTradingValueRaw": "2114623000",
-      "lowPriceRaw": "286.97",
       "compareToPreviousClosePriceRaw": "3.70",
       "fluctuationsRatioRaw": "1.30",
-      "marketValueFullRaw": "1613446800000",
       "openPriceRaw": "287.22",
-      "highPriceRaw": "289.39"
+      "highPriceRaw": "289.39",
+      "lowPriceRaw": "286.97",
+      "accumulatedTradingVolumeRaw": "7330184",
+      "accumulatedTradingValueRaw": "2114623000",
+      "marketValueFullRaw": "1613446800000"
     },
     {
       "reutersCode": "AMZN.O",
@@ -523,14 +523,14 @@
       "marketValueKrwRaw": "3973787691680898",
       "accumulatedTradingValueKrwRaw": "5124186349800",
       "closePriceRaw": "274.21",
-      "accumulatedTradingVolumeRaw": "13949829",
-      "accumulatedTradingValueRaw": "3823449000",
-      "lowPriceRaw": "273.15",
       "compareToPreviousClosePriceRaw": "0.97",
       "fluctuationsRatioRaw": "0.36",
-      "marketValueFullRaw": "2965070654888",
       "openPriceRaw": "274.66",
-      "highPriceRaw": "275.60"
+      "highPriceRaw": "275.60",
+      "lowPriceRaw": "273.15",
+      "accumulatedTradingVolumeRaw": "13949829",
+      "accumulatedTradingValueRaw": "3823449000",
+      "marketValueFullRaw": "2965070654888"
     },
     {
       "reutersCode": "NVDA.O",
@@ -601,14 +601,14 @@
       "marketValueKrwRaw": "4561933584000000",
       "accumulatedTradingValueKrwRaw": "22250326068600",
       "closePriceRaw": "141.83",
-      "accumulatedTradingVolumeRaw": "116821516",
-      "accumulatedTradingValueRaw": "16602243000",
-      "lowPriceRaw": "139.88",
       "compareToPreviousClosePriceRaw": "1.02",
       "fluctuationsRatioRaw": "0.72",
-      "marketValueFullRaw": "3403920000000",
       "openPriceRaw": "140.02",
-      "highPriceRaw": "143.57"
+      "highPriceRaw": "143.57",
+      "lowPriceRaw": "139.88",
+      "accumulatedTradingVolumeRaw": "116821516",
+      "accumulatedTradingValueRaw": "16602243000",
+      "marketValueFullRaw": "3403920000000"
     },
     {
       "reutersCode": "META.O",
@@ -679,14 +679,14 @@
       "marketValueKrwRaw": "2563979042269977",
       "accumulatedTradingValueKrwRaw": "5324611919600",
       "closePriceRaw": "736.89",
-      "accumulatedTradingVolumeRaw": "5385109",
-      "accumulatedTradingValueRaw": "3972998000",
-      "lowPriceRaw": "729.51",
       "compareToPreviousClosePriceRaw": "6.67",
       "fluctuationsRatioRaw": "0.91",
-      "marketValueFullRaw": "1913131653686",
       "openPriceRaw": "731.77",
-      "highPriceRaw": "744.64"
+      "highPriceRaw": "744.64",
+      "lowPriceRaw": "729.51",
+      "accumulatedTradingVolumeRaw": "5385109",
+      "accumulatedTradingValueRaw": "3972998000",
+      "marketValueFullRaw": "1913131653686"
     },
     {
       "reutersCode": "TSLA.O",
@@ -757,14 +757,14 @@
       "marketValueKrwRaw": "2084666769120782",
       "accumulatedTradingValueKrwRaw": "7282197833000",
       "closePriceRaw": "393.52",
-      "accumulatedTradingVolumeRaw": "13762933",
-      "accumulatedTradingValueRaw": "5433665000",
-      "lowPriceRaw": "393.00",
       "compareToPreviousClosePriceRaw": "-0.50",
       "fluctuationsRatioRaw": "-0.13",
-      "marketValueFullRaw": "1555489306910",
       "openPriceRaw": "399.25",
-      "highPriceRaw": "399.50"
+      "highPriceRaw": "399.50",
+      "lowPriceRaw": "393.00",
+      "accumulatedTradingVolumeRaw": "13762933",
+      "accumulatedTradingValueRaw": "5433665000",
+      "marketValueFullRaw": "1555489306910"
     }
   ],
   "krStocks": [
@@ -835,8 +835,8 @@
         "tradableStatusUpdatedAt": "2026-12-24T07:10:14.079+09:00",
         "accumulatedTradingVolume": "8,113,310",
         "accumulatedTradingValue": "1조 4,903억",
-        "accumulatedTradingVolumeRaw": "8113310",
-        "accumulatedTradingValueRaw": "1490316000000"
+        "accumulatedTradingValueRaw": "1490316000000",
+        "accumulatedTradingVolumeRaw": "8113310"
       },
       "integratedPriceInfo": {
         "openPrice": "184,100",
@@ -844,8 +844,8 @@
         "lowPrice": "181,600",
         "accumulatedTradingVolume": "19,848,560",
         "accumulatedTradingValue": "3조 6,440억",
-        "accumulatedTradingVolumeRaw": "19848560",
-        "accumulatedTradingValueRaw": "3643997000000"
+        "accumulatedTradingValueRaw": "3643997000000",
+        "accumulatedTradingVolumeRaw": "19848560"
       },
       "isinCode": "KR7005930003",
       "myDataCode": null,
@@ -858,15 +858,15 @@
       },
       "marketSessionType": "afterMarket",
       "closePriceRaw": "183900",
+      "highPriceRaw": "185000",
+      "openPriceRaw": "184100",
+      "marketValueFullRaw": "1075130636011200",
       "compareToPreviousClosePriceRaw": "3100",
       "fluctuationsRatioRaw": "1.71",
-      "openPriceRaw": "184100",
-      "highPriceRaw": "185000",
-      "lowPriceRaw": "181600",
-      "accumulatedTradingVolumeRaw": "11735250",
-      "accumulatedTradingValueRaw": "2153681000000",
       "marketValueFull": "1,075,130,636,011,200",
-      "marketValueFullRaw": "1075130636011200"
+      "accumulatedTradingValueRaw": "2153681000000",
+      "accumulatedTradingVolumeRaw": "11735250",
+      "lowPriceRaw": "181600"
     },
     {
       "itemCode": "000660",
@@ -935,8 +935,8 @@
         "tradableStatusUpdatedAt": "2026-12-24T07:10:12.984+09:00",
         "accumulatedTradingVolume": "934,586",
         "accumulatedTradingValue": "1조 1,085억",
-        "accumulatedTradingVolumeRaw": "934586",
-        "accumulatedTradingValueRaw": "1108473000000"
+        "accumulatedTradingValueRaw": "1108473000000",
+        "accumulatedTradingVolumeRaw": "934586"
       },
       "integratedPriceInfo": {
         "openPrice": "1,198,000",
@@ -944,8 +944,8 @@
         "lowPrice": "1,171,000",
         "accumulatedTradingVolume": "2,754,025",
         "accumulatedTradingValue": "3조 2,608억",
-        "accumulatedTradingVolumeRaw": "2754025",
-        "accumulatedTradingValueRaw": "3260797000000"
+        "accumulatedTradingValueRaw": "3260797000000",
+        "accumulatedTradingVolumeRaw": "2754025"
       },
       "isinCode": "KR7000660001",
       "myDataCode": null,
@@ -958,15 +958,15 @@
       },
       "marketSessionType": "afterMarket",
       "closePriceRaw": "1175000",
+      "highPriceRaw": "1208000",
+      "openPriceRaw": "1201000",
+      "marketValueFullRaw": "830488934275000",
       "compareToPreviousClosePriceRaw": "-2000",
       "fluctuationsRatioRaw": "-0.17",
-      "openPriceRaw": "1201000",
-      "highPriceRaw": "1208000",
-      "lowPriceRaw": "1171000",
-      "accumulatedTradingVolumeRaw": "1819439",
-      "accumulatedTradingValueRaw": "2152324000000",
       "marketValueFull": "830,488,934,275,000",
-      "marketValueFullRaw": "830488934275000"
+      "accumulatedTradingValueRaw": "2152324000000",
+      "accumulatedTradingVolumeRaw": "1819439",
+      "lowPriceRaw": "1171000"
     }
   ]
 }
